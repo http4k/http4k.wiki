@@ -21,8 +21,7 @@ fun main(args: Array<String>) {
 
 Command-line JVM options, however, were tuned for the test to take advantage of various JVM features.
 
-### Results
-
 The full implementation of the benchmark can be found [here](https://github.com/TechEmpower/FrameworkBenchmarks/tree/master/frameworks/Kotlin/http4k).
 
+### Results
 Results and analysis will be posted here when the next round (R15) of the benchmarks is published.
