@@ -22,7 +22,7 @@ plugging together of services without HTTP container being required.
    * [Templating:](#user-content-templating-modules) Caching and Hot-Reload engine support for Handlebars
 
 ## Rationale
-*http4k* is the distillation of 15 years worth of experience of using various server-side libraries and we've stolen good ideas from everywhere we can. For instance - 
+**http4k** is the distillation of 15 years worth of experience of using various server-side libraries and we've stolen good ideas from everywhere we can. For instance - 
 the routing module is inspired by [UtterlyIdle](https://github.com/bodar/utterlyidle), the "Server as a function" and filter model is stolen from 
 [Finagle](https://twitter.github.io/finagle/), and the contract module/Swagger generator is ported from [Fintrospect](http://fintrospect.io). With the growing 
 adoption of Kotlin, we wanted something that would fully leverage the features of the language and it felt like a good time to start something from scratch.
