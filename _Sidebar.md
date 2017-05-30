@@ -10,6 +10,7 @@
 * [Message Format](Message-Format-Modules)
 #### [Testing](Application-Testing)
 #### [Example apps](Examples)
+#### [Performance](Performance)
 
 #### Status
 [![coverage](https://coveralls.io/repos/http4k/http4k/badge.svg?branch=master)](https://coveralls.io/github/http4k/http4k?branch=master)
