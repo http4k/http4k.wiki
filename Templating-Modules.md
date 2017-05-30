@@ -1,4 +1,4 @@
-**Gradle:** ```compile group: "org.http4k", name: "http4k-template-handlebars", version: "1.25.1"```
+**Gradle:** ```compile group: "org.http4k", name: "http4k-template-handlebars", version: "X.X.X"```
 
 The pluggable **http4k** templating API adds `ViewModel` rendering for common templating libraries. The implementations provide the a number of renderers for views:
 * Cached on the classpath

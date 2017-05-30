@@ -45,6 +45,9 @@ HTTP contract, which means (in combination with CDC suites) we can end-to-end te
 means that you are easily able to answer questions like "what happens if this HTTP dependency continually takes > 5 seconds to respond?" - which is a question you 
 can't easily answer if you're faking out your dependencies inside the HTTP boundary.
 
+## Installation
+All **http4k** libraries are available on Maven Central and JCenter. 
+
 ## Acknowledgments
 
 * [Dan Bodart](https://twitter.com/DanielBodart)'s [utterlyidle](https://github.com/bodar/utterlyidle)

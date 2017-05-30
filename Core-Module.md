@@ -1,4 +1,4 @@
-**Gradle:** ```compile group: "org.http4k", name: "http4k-core", version: "1.25.1"```
+**Gradle:** ```compile group: "org.http4k", name: "http4k-core", version: "X.X.X"```
 
 The core module has ZERO dependencies and provides the following:
 * Immutable versions of the HTTP spec objects (Request, Response, Cookies etc).

@@ -1,8 +1,8 @@
-**Gradle (Argo):**  ```compile group: "org.http4k", name: "http4k-format-argo", version: "1.25.1"```
+**Gradle (Argo):**  ```compile group: "org.http4k", name: "http4k-format-argo", version: "X.X.X"```
 
-**Gradle (Gson):**  ```compile group: "org.http4k", name: "http4k-format-gson", version: "1.25.1"```
+**Gradle (Gson):**  ```compile group: "org.http4k", name: "http4k-format-gson", version: "X.X.X"```
 
-**Gradle (Jackson):** ```compile group: "org.http4k", name: "http4k-format-jackson", version: "1.25.1"```
+**Gradle (Jackson):** ```compile group: "org.http4k", name: "http4k-format-jackson", version: "X.X.X"```
 
 These modules add the ability to use JSON as a first-class citizen when reading from and to HTTP messages. Each implementation adds a set of 
 standard methods and extension methods for converting common types into native JSON objects, including custom Lens methods for each library so that 
