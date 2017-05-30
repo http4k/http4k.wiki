@@ -1,7 +1,7 @@
 ## [http4k](http4k)
 * [Quickstart](Quickstart)
 * [Modules](Modules)
-    * [Core](Modules-Core)
+    * [Core](Core-Module)
     * [HTTP Clients](Client-Modules)
     * [Server backends](Server-Modules)
     * [Typesafe Contracts](Contract-Module)
