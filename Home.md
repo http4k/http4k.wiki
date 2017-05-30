@@ -46,7 +46,8 @@ means that you are easily able to answer questions like "what happens if this HT
 can't easily answer if you're faking out your dependencies inside the HTTP boundary.
 
 ## Installation
-All **http4k** libraries are available on Maven Central and JCenter. 
+All **http4k** libraries are available on Maven Central and JCenter. Add the following to your Gradle file, substituting in the latest version displayed in the sidebar:
+```compile group: "org.http4k", name: "http4k-core", version: "X.X.X"```
 
 ## Acknowledgments
 
