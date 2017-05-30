@@ -1,4 +1,4 @@
-## [http4k](http4k)
+## [http4k](Home)
 * [Rationale](Rationale)
 * [Quickstart](Quickstart)
 * [Modules](Modules)
