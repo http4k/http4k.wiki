@@ -1,6 +1,7 @@
-#### Installation (Gradle)
+### Installation (Gradle)
 ```compile group: "org.http4k", name: "http4k-core", version: "X.X.X"```
 
+### About
 The core module has ZERO dependencies and provides the following:
 * Immutable versions of the HTTP spec objects (Request, Response, Cookies etc).
 * HTTP handler and filter abstractions which models services as simple, composable functions.

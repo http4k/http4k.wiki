@@ -1,6 +1,8 @@
-**Gradle (Apache):** ```compile group: "org.http4k", name: "http4k-client-apache", version: "X.X.X"```
-**Gradle (OkHttp):** ```compile group: "org.http4k", name: "http4k-client-okhttp", version: "X.X.X"```
+### Installation (Gradle)
+**(Apache):** ```compile group: "org.http4k", name: "http4k-client-apache", version: "X.X.X"```
+**(OkHttp):** ```compile group: "org.http4k", name: "http4k-client-okhttp", version: "X.X.X"```
 
+### About
 Supported HTTP client adapter APIs are wrapped to provide an `HttpHandler` interface in 1 LOC:
 
 ```kotlin

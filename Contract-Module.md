@@ -1,5 +1,7 @@
-**Gradle:** ```compile group: "org.http4k", name: "http4k-contract", version: "X.X.X"```
+### Installation (Gradle)
+```compile group: "org.http4k", name: "http4k-contract", version: "X.X.X"```
 
+### About
 The `http4k-contract` module adds a much more sophisticated routing mechanism to that available in `http4k-core`. It adds the facility 
 to declare server-side `Routes` in a completely typesafe way, leveraging the Lens functionality from the core. These `Routes` are 
 combined into `RouteModules`, which have the following features:
