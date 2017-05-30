@@ -1,6 +1,6 @@
 ### [http4k](Home)
-#### [Rationale](Rationale)
-#### [Quickstart](Quickstart)
+* [Rationale](Rationale)
+* [Quickstart](Quickstart)
 #### [Modules](Modules)
 * [Core](Core-Module)
 * [HTTP Clients](HTTP-Client-Modules)
