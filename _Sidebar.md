@@ -1,4 +1,5 @@
-### [Home](Home)
+### [Home](Home) [![Download](https://api.bintray.com/packages/http4k/maven/http4k-core/images/download.svg)](https://bintray.com/http4k/maven/http4k-core/_latestVersion)
+
 #### [Quickstart](Quickstart)
 #### [Modules](Modules)
 * [Core](Core-Module)
