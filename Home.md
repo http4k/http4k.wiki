@@ -15,11 +15,11 @@ of 2 types of simple function:
 plugging together of services without HTTP container being required.
 * **Dependency-lite:** The `http4k-core` module has ZERO dependencies. Add-on modules only have dependencies required for specific implementation.
 * **Modularity:** Common behaviours are abstracted into the `http4k-core` module. Current add-ons cover:
-   * [Client:](#user-content-http-client-adapter-modules) HTTP client adapters for Apache and OkHttp
-   * [Server:](#user-content-server-backend-modules) Single LOC Server spinup for Jetty, Netty and Undertow
-   * [Contracts:](#user-content-contracts-module) Typesafe, auto-validating, self-documenting (via Swagger) HTTP services
-   * [Message formats:](#user-content-message-format-modules) HTTP message adapters for Argo JSON, Gson JSON and Jackson JSON (includes auto-marshalling)
-   * [Templating:](#user-content-templating-modules) Caching and Hot-Reload engine support for Handlebars
+   * Pluggable HTTP client adapters for Apache and OkHttp
+   * Pluggable Server backends: Single LOC Server spinup for Jetty, Netty and Undertow
+   * Typesafe, auto-validating, self-documenting (via Swagger) contracts for HTTP services
+   * HTTP message adapters for Argo JSON, Gson JSON and Jackson JSON (includes auto-marshalling)
+   * Templating support: Caching and Hot-Reload engine support for Handlebars
 
 ## Rationale
 **http4k** is the distillation of 15 years worth of experience of using various server-side libraries and we've stolen good ideas from everywhere we can. For instance - 
