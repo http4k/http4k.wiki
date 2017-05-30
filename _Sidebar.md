@@ -7,7 +7,7 @@
 * [Server backends](Server-Backend-Modules)
 * [Typesafe Contracts](Contract-Module)
 * [Templating](Templating-Modules)
-* [Message Fromat](Message-Format-Modules)
+* [Message Format](Message-Format-Modules)
 #### [Testing](Application-Testing)
 #### [Example apps](Examples)
 
