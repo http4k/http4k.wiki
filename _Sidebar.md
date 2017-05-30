@@ -1,5 +1,5 @@
 ## [http4k](http4k)
-* [Getting Started](getting-started)
+* [Quickstart](quickstart)
 * [Modules](modules)
     * [Core](modules-core)
     * [HTTP Clients](modules-client)
@@ -7,6 +7,7 @@
     * [Typesafe Contracts](modules-contracts)
     * [Templating](modules-templating)
     * [Message Fromat](modules-formats)
+* [Testing](examples)
 * [Example apps](examples)
 
 ### Status
