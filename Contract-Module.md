@@ -39,13 +39,14 @@ fun echo(nameFromPath: String): HttpHandler = {
 val serverRoute: ServerRoute = route.at(GET) / "echo" / Path.of("name") bind ::echo
 ```
 
-#### 3. Combining Routes into Modules
-Finally, `ServerRoutes` are added into a reusable `RouteModule` (several of which can be combined) and then this is turned into a standard `HttpHandler`.
+#### 3. Combining Routes into a contract and bind to a context
+Finally, `ServerRoutes` are added into a reusable `Contract` in the standard way:
 ```kotlin
-val handler: HttpHandler = RouteModule(Root / "context", Swagger(ApiInfo("My great API", "v1.0"), Argo))
-    .securedBy(ApiKey(Query.int().required("api"), { it == 42 }))
-    .withRoute(serverRoute)
-    .toHttpHandler()
+val security = ApiKey(Query.int().required("api"), { it == 42 })
+val handler = routes(
+    "/api/v1" by contract(Swagger(ApiInfo("My great API", "v1.0"), Argo), "", security)
+                      .withRoute(serverRoute)
+)
 ```
 
 When launched, Swagger format documentation (including JSON schema models) can be found at the route of the module.
