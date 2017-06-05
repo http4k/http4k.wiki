@@ -68,8 +68,8 @@ Check out the `org.http4k.filter` package for the exact list.
 Basic routing for mapping a URL pattern to an `HttpHandler`:
 ```kotlin
 routes(
-    GET to "/hello/{name:*}" by { request: Request -> Response(OK).body("Hello, ${request.path("name")}!") },
-    POST to "/fail" by { request: Request -> Response(INTERNAL_SERVER_ERROR) }
+    "/hello/{name:*}" to GET by { request: Request -> Response(OK).body("Hello, ${request.path("name")}!") },
+    "/fail" to POST by { request: Request -> Response(INTERNAL_SERVER_ERROR) }
 ).asServer(Jetty(8000)).start()
 ```
 
@@ -100,7 +100,7 @@ To use the Lens, simply `invoke() or extract()` it using an HTTP message to extr
 
 ```kotlin
 val handler = routes(
-    GET to "/hello/{date:*}" by { request: Request -> 
+    "/hello/{date:*}" to GET by { request: Request -> 
          val pathDate: LocalDate = pathLocalDate(request) 
          // SAME AS: 
          // val pathDate: LocalDate = pathLocalDate.extract(request)
@@ -134,6 +134,6 @@ val modifiedRequest: Request = Request(Method.GET, "http://google.com/{pathLocal
 Creates `curl` command for a given request:
 
 ```kotlin
-val curl = post("http://httpbin.org/post").body(listOf("foo" to "bar").toBody()).toCurl()
+val curl = Request(POST, "http://httpbin.org/post").body(listOf("foo" to "bar").toBody()).toCurl()
 // curl -X POST --data "foo=bar" "http://httpbin.org/post"
 ```

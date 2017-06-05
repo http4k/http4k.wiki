@@ -15,40 +15,41 @@ include [Swagger/OpenAPI](http://swagger.io/) documentation, including generatio
 * **Security:** to secure the `Routes`  against unauthorised access. Current implementations include `ApiKey`.
 
 #### 1. Defining a Route
-Firstly, create a route with the desired contract of headers, queries and body parameters. 
+Firstly, create a route with the desired contract of path, headers, queries and body parameters. 
 ```kotlin
 val ageQuery = Query.int().required("age")
-val body = Body.string(TEXT_PLAIN).toLens()
+val stringBody = Body.string(TEXT_PLAIN).toLens()
 
-val route = Route("echo").taking(ageQuery).body(body)
+val route = ("/echo" / Path.of("name")
+    query ageQuery
+    body stringBody
+            to Method.GET)
 ```
 
 #### 2. Dynamic binding of calls to an HttpHandler
-Next, define a dynamic path for this `Route` and then bind it to a function which creates an `HttpHandler` for each invocation,
+Next, bind this route to a function which creates an `HttpHandler` for each invocation,
 which receives the dynamic path elements from the path:
 ```kotlin
-val ageQuery = Query.int().required("age")
-val body = Body.string(TEXT_PLAIN).toLens()
+fun echo(nameFromPath: String): HttpHandler = { request: Request ->
+    val age = ageQuery(request)
+    val sentMessage = stringBody(request)
 
-fun echo(nameFromPath: String): HttpHandler = {
-    request: Request ->
-        val age = ageQuery(request)
-        val sentMessage = body(request)
-        Response(OK).with(
-            body to "hello $nameFromPath you are $age. You sent $sentMessage"
-        )
+    Response(OK).with(
+        stringBody of "hello $nameFromPath you are $age. You sent $sentMessage"
+    )
 }
 
-val serverRoute: ServerRoute = route.at(GET) / "echo" / Path.of("name") bind ::echo
+val routeWithBindings = route handler ::echo meta RouteMeta("echo")
 ```
 
 #### 3. Combining Routes into a contract and bind to a context
-Finally, `ServerRoutes` are added into a reusable `Contract` in the standard way:
+Finally, there `ServerRoutes` are added into a reusable `Contract` in the standard way, defining a renderer (in this example Swagger) and a security model (in this case an API-Key):
 ```kotlin
 val security = ApiKey(Query.int().required("api"), { it == 42 })
-val handler = routes(
-    "/api/v1" by contract(Swagger(ApiInfo("My great API", "v1.0"), Argo), "", security)
-                      .withRoute(serverRoute)
+val handler: HttpHandler = routes(
+    "/api/v1" by contract(Swagger(ApiInfo("My great API", "v1.0"), Argo), "", security,
+    serverRoute,
+    ... more server routes ...
 )
 ```
 
