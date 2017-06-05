@@ -1,3 +1,6 @@
+##NOTE
+The Contract API is still in Beta in undergoing changes as it is finalised.
+
 ### Installation (Gradle)
 ```compile group: "org.http4k", name: "http4k-contract", version: "X.X.X"```
 
