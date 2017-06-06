@@ -49,13 +49,7 @@ HTTP contract, which means (in combination with CDC suites) we can end-to-end te
 means that you are easily able to answer questions like "what happens if this HTTP dependency continually takes > 5 seconds to respond?" - which is a question you 
 can't easily answer if you're faking out your dependencies inside the HTTP boundary.
 
-## Installation
-All **http4k** libraries are available on Maven Central and JCenter. Add the following to your Gradle file, substituting in the latest version displayed in the sidebar:
-```
-compile group: "org.http4k", name: "http4k-core", version: "X.X.X"
-```
-
-## Module feature overview
+## Module feature overview
 * [Core:](https://github.com/http4k/http4k/wiki/Core-Module) 
     * Base HTTP handler and **immutable HTTP message** objects, cookie handling. 
     * Commonly used HTTP functionalities provided as reusable Filters (caching, debugging, **Zipkin request tracing**)
@@ -88,6 +82,13 @@ compile group: "org.http4k", name: "http4k-core", version: "X.X.X"
         * **Jackson** -includes support for **fully automatic marshalling of Data classes**)
         * **Gson**
         * **Argo**
+
+
+## Installation
+All **http4k** libraries are available on Maven Central and JCenter. Add the following to your Gradle file, substituting in the latest version displayed in the sidebar:
+```
+compile group: "org.http4k", name: "http4k-core", version: "X.X.X"
+```
 
 ## Acknowledgments
 
