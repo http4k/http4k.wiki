@@ -47,7 +47,7 @@ Finally, there `ServerRoutes` are added into a reusable `Contract` in the standa
 ```kotlin
 val security = ApiKey(Query.int().required("api"), { it == 42 })
 val handler: HttpHandler = routes(
-    "/api/v1" by contract(Swagger(ApiInfo("My great API", "v1.0"), Argo), "", security,
+    "/api/v1" bind contract(Swagger(ApiInfo("My great API", "v1.0"), Argo), "", security,
     serverRoute,
     ... more server routes ...
 )
